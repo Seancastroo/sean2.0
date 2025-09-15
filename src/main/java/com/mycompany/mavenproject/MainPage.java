@@ -40,7 +40,7 @@ public class MainPage extends javax.swing.JFrame {
                 jButton2ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, 110, 90));
+        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, 110, 40));
 
         jButton3.setText("Subtraction");
         jButton3.addActionListener(new java.awt.event.ActionListener() {
@@ -48,7 +48,7 @@ public class MainPage extends javax.swing.JFrame {
                 jButton3ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 30, 110, 90));
+        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 30, 110, 40));
 
         jButton4.setText("Multiplication");
         jButton4.addActionListener(new java.awt.event.ActionListener() {
@@ -56,7 +56,7 @@ public class MainPage extends javax.swing.JFrame {
                 jButton4ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 130, 110, 90));
+        getContentPane().add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 90, 110, 40));
 
         jButton5.setText("Division");
         jButton5.addActionListener(new java.awt.event.ActionListener() {
@@ -64,7 +64,7 @@ public class MainPage extends javax.swing.JFrame {
                 jButton5ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton5, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 130, 110, 90));
+        getContentPane().add(jButton5, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 90, 110, 40));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents

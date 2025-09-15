@@ -60,16 +60,21 @@ public class NewJFrame extends javax.swing.JFrame {
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jButton1.setText("CE");
-        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 120, -1, 37));
+        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 120, 90, 40));
 
         jButton2.setText("C");
-        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(224, 120, 79, 37));
+        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 120, 79, 37));
 
         jButton3.setText("DEL");
-        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(337, 120, -1, 37));
+        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 120, 110, 37));
 
         jButton4.setText("%");
-        getContentPane().add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(12, 120, 93, 37));
+        jButton4.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton4ActionPerformed(evt);
+            }
+        });
+        getContentPane().add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 120, 100, 40));
 
         jButton5.setText("1/x");
         jButton5.addActionListener(new java.awt.event.ActionListener() {
@@ -77,7 +82,7 @@ public class NewJFrame extends javax.swing.JFrame {
                 jButton5ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton5, new org.netbeans.lib.awtextra.AbsoluteConstraints(12, 175, 93, 39));
+        getContentPane().add(jButton5, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 170, 60, 39));
 
         jButton6.setText("x²");
         jButton6.addActionListener(new java.awt.event.ActionListener() {
@@ -85,61 +90,66 @@ public class NewJFrame extends javax.swing.JFrame {
                 jButton6ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton6, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 175, -1, 39));
+        getContentPane().add(jButton6, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 170, 60, 39));
 
         jButton7.setText("²√x");
-        getContentPane().add(jButton7, new org.netbeans.lib.awtextra.AbsoluteConstraints(224, 175, -1, 39));
+        getContentPane().add(jButton7, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 170, 60, 39));
 
         jButton8.setText("/");
-        getContentPane().add(jButton8, new org.netbeans.lib.awtextra.AbsoluteConstraints(337, 175, 76, 39));
+        getContentPane().add(jButton8, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 170, 80, 39));
 
         jButton9.setText("7");
-        getContentPane().add(jButton9, new org.netbeans.lib.awtextra.AbsoluteConstraints(12, 220, 93, 39));
+        getContentPane().add(jButton9, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 220, 50, 39));
 
         jButton10.setText("4");
-        getContentPane().add(jButton10, new org.netbeans.lib.awtextra.AbsoluteConstraints(6, 265, 93, 39));
+        getContentPane().add(jButton10, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 270, 50, 39));
 
         jButton11.setText("1");
-        getContentPane().add(jButton11, new org.netbeans.lib.awtextra.AbsoluteConstraints(6, 310, 93, 39));
+        getContentPane().add(jButton11, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 320, 50, 39));
 
         jButton12.setText("+/-");
-        getContentPane().add(jButton12, new org.netbeans.lib.awtextra.AbsoluteConstraints(6, 355, 93, 39));
+        getContentPane().add(jButton12, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 370, 50, 39));
 
         jButton13.setText("8");
-        getContentPane().add(jButton13, new org.netbeans.lib.awtextra.AbsoluteConstraints(130, 220, 76, 39));
+        getContentPane().add(jButton13, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 220, 60, 39));
 
         jButton14.setText("5");
-        getContentPane().add(jButton14, new org.netbeans.lib.awtextra.AbsoluteConstraints(124, 265, 82, 39));
+        getContentPane().add(jButton14, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 270, 60, 39));
 
         jButton15.setText("2");
-        getContentPane().add(jButton15, new org.netbeans.lib.awtextra.AbsoluteConstraints(124, 310, 82, 39));
+        jButton15.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton15ActionPerformed(evt);
+            }
+        });
+        getContentPane().add(jButton15, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 320, 60, 39));
 
         jButton16.setText("0");
-        getContentPane().add(jButton16, new org.netbeans.lib.awtextra.AbsoluteConstraints(124, 355, 82, 39));
+        getContentPane().add(jButton16, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 370, 60, 39));
 
         jButton17.setText("9");
-        getContentPane().add(jButton17, new org.netbeans.lib.awtextra.AbsoluteConstraints(224, 220, 79, 39));
+        getContentPane().add(jButton17, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 220, 60, 39));
 
         jButton18.setText("6");
-        getContentPane().add(jButton18, new org.netbeans.lib.awtextra.AbsoluteConstraints(224, 265, 79, 39));
+        getContentPane().add(jButton18, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 270, 70, 40));
 
         jButton19.setText("3");
-        getContentPane().add(jButton19, new org.netbeans.lib.awtextra.AbsoluteConstraints(224, 310, 79, 39));
+        getContentPane().add(jButton19, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 320, 70, 39));
 
         jButton20.setText(".");
-        getContentPane().add(jButton20, new org.netbeans.lib.awtextra.AbsoluteConstraints(224, 355, 79, 39));
+        getContentPane().add(jButton20, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 370, 70, 39));
 
         jButton21.setText("x");
-        getContentPane().add(jButton21, new org.netbeans.lib.awtextra.AbsoluteConstraints(337, 220, 76, 39));
+        getContentPane().add(jButton21, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 220, 80, 39));
 
         jButton22.setText("-");
-        getContentPane().add(jButton22, new org.netbeans.lib.awtextra.AbsoluteConstraints(337, 265, 76, 39));
+        getContentPane().add(jButton22, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 270, 80, 39));
 
         jButton23.setText("=");
-        getContentPane().add(jButton23, new org.netbeans.lib.awtextra.AbsoluteConstraints(337, 355, 76, 39));
+        getContentPane().add(jButton23, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 370, 100, 60));
 
         jButton24.setText("+");
-        getContentPane().add(jButton24, new org.netbeans.lib.awtextra.AbsoluteConstraints(337, 310, 76, 39));
+        getContentPane().add(jButton24, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 320, 80, 39));
 
         jLabel1.setText("   mc");
         getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(6, 92, 33, -1));
@@ -167,6 +177,14 @@ public class NewJFrame extends javax.swing.JFrame {
     private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5ActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jButton5ActionPerformed
+
+    private void jButton15ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton15ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jButton15ActionPerformed
+
+    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jButton4ActionPerformed
 
     /**
      * @param args the command line arguments

@@ -47,14 +47,14 @@ public class aug4 extends javax.swing.JFrame {
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setText("CAFETERIA");
-        getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 10, -1, -1));
+        getContentPane().add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 10, -1, -1));
 
         jLabel2.setText("[1] HOTDOG P10.00");
-        getContentPane().add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 30, -1, -1));
+        getContentPane().add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 30, -1, 30));
 
         jLabel3.setText("[2] SIOPAO P7.00");
-        getContentPane().add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 50, -1, -1));
-        getContentPane().add(csh, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 260, 90, -1));
+        getContentPane().add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(210, 30, -1, 30));
+        getContentPane().add(csh, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 260, 180, -1));
 
         jButton1.setText("CHANGE");
         jButton1.addActionListener(new java.awt.event.ActionListener() {
@@ -63,10 +63,10 @@ public class aug4 extends javax.swing.JFrame {
             }
         });
         getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 290, 90, -1));
-        getContentPane().add(opt1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 80, 90, -1));
+        getContentPane().add(opt1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 80, 180, -1));
 
         jTextField3.setEnabled(false);
-        getContentPane().add(jTextField3, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 140, 90, -1));
+        getContentPane().add(jTextField3, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 140, 180, -1));
 
         jButton2.setText("CHOOSE");
         jButton2.addActionListener(new java.awt.event.ActionListener() {
@@ -83,7 +83,7 @@ public class aug4 extends javax.swing.JFrame {
             }
         });
         getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 230, 90, -1));
-        getContentPane().add(txtquan, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 200, 90, -1));
+        getContentPane().add(txtquan, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 200, 180, -1));
 
         jLabel4.setText("Option");
         getContentPane().add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 80, -1, -1));
@@ -92,7 +92,7 @@ public class aug4 extends javax.swing.JFrame {
         getContentPane().add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 260, -1, -1));
 
         jTextField5.setEnabled(false);
-        getContentPane().add(jTextField5, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 170, 90, -1));
+        getContentPane().add(jTextField5, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 170, 180, -1));
 
         jLabel6.setText("QUANTITY");
         getContentPane().add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 200, -1, -1));
@@ -112,11 +112,25 @@ public class aug4 extends javax.swing.JFrame {
         jTextField5.setText("10 Pesos");
         
         opt1.enable(false);
+       
         }
+        if(choose == 2)
+        {
+        JOptionPane.showMessageDialog(rootPane, "YOU CHOOSE SIOPAO", "CAFETERIA", JOptionPane.INFORMATION_MESSAGE);
+        jTextField3.setText("SIOPAO");
+        jTextField5.setText("7 Pesos");
+        
+        opt1.enable(false);
+       
+        }
+        
+        
+        
+        
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-        // TODO add your handling code here:
+           // TODO add your handling code here:
         int hot = 10;
         int quantity = Integer.parseInt(txtquan.getText());
         int quan1 = quantity * hot;
